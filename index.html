@@ -18,6 +18,10 @@ img{display:block;max-width:100%}
 .eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:600}
 .btn{display:inline-block;padding:17px 38px;border:1px solid var(--gold);background:linear-gradient(120deg,var(--gold),var(--gold-l),var(--gold));color:var(--ink);font:600 13px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:filter .25s,transform .25s}
 .btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.social{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+#reg .social{justify-content:center;margin-top:24px}
+.btn.ghost{background:none;color:var(--gold-l);padding:14px 24px}
+#reg .btn.ghost{color:var(--ink)}
 .rule{width:90px;height:1px;background:var(--gold);margin:22px auto;position:relative}
 .rule:after{content:"";position:absolute;left:41px;top:-4px;width:8px;height:8px;border:1px solid var(--gold);background:var(--ivory);transform:rotate(45deg)}
 
@@ -124,6 +128,10 @@ dialog::backdrop{background:rgba(8,7,6,.9)}
   <div class="date">21 февраля 2027</div>
   <p class="lead">Один день, чтобы увидеть, примерить и попробовать вашу свадьбу.</p>
   <a class="btn" href="#reg">Зарегистрироваться</a>
+  <div class="social">
+   <a class="btn ghost" href="https://t.me/greenka_wed_bot?start=site" target="_blank" rel="noopener">Мы в Telegram</a>
+   <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOIPN_53ovRlYyBI0hfsWEU4vGldoBubAFdObdwRmDW5QzLG1rM" target="_blank" rel="noopener">Мы в MAX</a>
+  </div>
  </div>
  <div class="hero-photo"><img src="img/hero.jpg" alt="Жених и невеста среди белых орхидей"></div>
 </header>
@@ -205,6 +213,10 @@ dialog::backdrop{background:rgba(8,7,6,.9)}
   <h2>Ваша свадьба начинается здесь</h2>
   <div class="rule"></div>
   <p class="intro">Зарегистрируйтесь и получите именное приглашение.</p>
+  <div class="social">
+   <a class="btn ghost" href="https://t.me/greenka_wed_bot?start=site" target="_blank" rel="noopener">Мы в Telegram</a>
+   <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOIPN_53ovRlYyBI0hfsWEU4vGldoBubAFdObdwRmDW5QzLG1rM" target="_blank" rel="noopener">Мы в MAX</a>
+  </div>
   <form id="form">
    <input id="name" required placeholder="Ваше имя" aria-label="Имя" autocomplete="name">
    <input required type="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel">
